@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your best Canvas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="top-controls">
+        <div class="size-control">
+            <span>min</span>
+            <input type="range" id="size" min="1" max="50" value="5">
+            <span>max</span>
+        </div>
+        <input type="color" name="color" id="color">
+    </div> 
+    <div class="workspace">
+        <div class="toolbar">
+            <p>Editing tools</p>
+            <button type="button" onclick="drawCanvas()">D</button>
+            <button type="button" onclick="eraseCanvas()">E</button>
+            <button type="button" onclick="undoCanvas()">↺</button>
+            <button type="button" onclick="cleanCanvas()">C</button>
+            <button type="button" onclick="stampMode()">Stamp</button>
+        </div>
+        <canvas id="canvas" width="900" height="500"></canvas>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
